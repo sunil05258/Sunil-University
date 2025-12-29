@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-md transition-all duration-300"
+        id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-gradient-to-tr from-primary to-secondary p-2 rounded-lg">
+                        <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600">Sunil
+                        University</span>
+                </a>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="departments.html" class="text-primary font-medium transition-colors">Departments</a>
+                    <a href="login.html"
+                        class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-full font-medium transition-all transform hover:scale-105 shadow-lg shadow-indigo-500/30">
+                        Portal Login
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-gray-900 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="bg-indigo-900 pt-32 pb-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                alt="Library" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-indigo-900/90 to-indigo-900/95"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-6 animate-slide-up">Program Curriculum</h1>
+            <p class="text-xl text-indigo-100 max-w-2xl mx-auto animate-slide-up" style="animation-delay: 0.2s">
+                Detailed course structures and learning maps for all our academic programs.
+            </p>
+        </div>
+    </header>
+
+    <main class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Sidebar / Content Layout -->
+        <div class="flex flex-col lg:flex-row gap-12">
+
+            <!-- Sidebar Navigation -->
+            <aside class="lg:w-1/4">
+                <div class="sticky top-24 bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4">Quick Navigation</h3>
+                    <nav class="space-y-2">
+                        <a href="#cs"
+                            class="flex items-center text-gray-600 hover:text-primary transition-colors p-2 hover:bg-gray-50 rounded-lg group">
+                            <i data-lucide="cpu" class="w-4 h-4 mr-3 text-gray-400 group-hover:text-primary"></i>
+                            Computer Science
+                        </a>
+                        <a href="#business"
+                            class="flex items-center text-gray-600 hover:text-primary transition-colors p-2 hover:bg-gray-50 rounded-lg group">
+                            <i data-lucide="briefcase" class="w-4 h-4 mr-3 text-gray-400 group-hover:text-primary"></i>
+                            Business
+                        </a>
+                        <a href="#medicine"
+                            class="flex items-center text-gray-600 hover:text-primary transition-colors p-2 hover:bg-gray-50 rounded-lg group">
+                            <i data-lucide="heart-pulse"
+                                class="w-4 h-4 mr-3 text-gray-400 group-hover:text-primary"></i>
+                            Medicine
+                        </a>
+                        <a href="#arts"
+                            class="flex items-center text-gray-600 hover:text-primary transition-colors p-2 hover:bg-gray-50 rounded-lg group">
+                            <i data-lucide="palette" class="w-4 h-4 mr-3 text-gray-400 group-hover:text-primary"></i>
+                            Arts
+                        </a>
+                        <a href="#engineering"
+                            class="flex items-center text-gray-600 hover:text-primary transition-colors p-2 hover:bg-gray-50 rounded-lg group">
+                            <i data-lucide="settings" class="w-4 h-4 mr-3 text-gray-400 group-hover:text-primary"></i>
+                            Civil & Mech
+                        </a>
+                    </nav>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <div class="lg:w-3/4 space-y-16">
+
+                <!-- Computer Science -->
+                <section id="cse" class="scroll-mt-24">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="bg-blue-100 p-2 rounded-lg">
+                            <i data-lucide="cpu" class="w-6 h-6 text-blue-600"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold text-gray-900">Computer Science & Engineering</h2>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                        <div class="p-6 border-b border-gray-100 bg-gray-50">
+                            <h3 class="font-bold text-lg text-gray-800">B.Sc. Computer Science (4 Years)</h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid md:grid-cols-2 gap-8">
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-4">Year 1: Foundations</h4>
+                                    <ul class="space-y-3 text-sm text-gray-600">
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Introduction
+                                            to Programming (Python)</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Calculus &
+                                            Linear Algebra</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Digital
+                                            Logic Design</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Data
+                                            Structures & Algorithms I</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-4">Year 2: Core Concepts</h4>
+                                    <ul class="space-y-3 text-sm text-gray-600">
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Object
+                                            Oriented Programming (Java)</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Database
+                                            Management Systems</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Operating
+                                            Systems</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Computer
+                                            Networks</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-4">Year 3: Advanced Topics</h4>
+                                    <ul class="space-y-3 text-sm text-gray-600">
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Artificial
+                                            Intelligence</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Web
+                                            Development & Cloud Computing</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Software
+                                            Engineering</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Cyber
+                                            Defense</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-4">Year 4: Specialization & Project</h4>
+                                    <ul class="space-y-3 text-sm text-gray-600">
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Machine
+                                            Learning / Big Data</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Final Year
+                                            Capstone Project</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Industry
+                                            Internship</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-blue-400 mt-1.5 mr-2"></span>Entrepreneurship
+                                            in Tech</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Business -->
+                <section id="business" class="scroll-mt-24">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="bg-purple-100 p-2 rounded-lg">
+                            <i data-lucide="briefcase" class="w-6 h-6 text-purple-600"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold text-gray-900">School of Business</h2>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                        <div class="p-6 border-b border-gray-100 bg-gray-50">
+                            <h3 class="font-bold text-lg text-gray-800">Bachelor of Business Admin (BBA)</h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid md:grid-cols-2 gap-8">
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-4">Core Modules</h4>
+                                    <ul class="space-y-3 text-sm text-gray-600">
+                                        <li class="flex items-start"><i data-lucide="check"
+                                                class="w-4 h-4 text-green-500 mr-2 mt-0.5"></i>Principles of Management
+                                        </li>
+                                        <li class="flex items-start"><i data-lucide="check"
+                                                class="w-4 h-4 text-green-500 mr-2 mt-0.5"></i>Financial Accounting</li>
+                                        <li class="flex items-start"><i data-lucide="check"
+                                                class="w-4 h-4 text-green-500 mr-2 mt-0.5"></i>Marketing Management</li>
+                                        <li class="flex items-start"><i data-lucide="check"
+                                                class="w-4 h-4 text-green-500 mr-2 mt-0.5"></i>Business Economics</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-4">Electives</h4>
+                                    <ul class="space-y-3 text-sm text-gray-600">
+                                        <li class="flex items-start"><i data-lucide="check"
+                                                class="w-4 h-4 text-green-500 mr-2 mt-0.5"></i>Digital Marketing
+                                            Strategy</li>
+                                        <li class="flex items-start"><i data-lucide="check"
+                                                class="w-4 h-4 text-green-500 mr-2 mt-0.5"></i>International Finance
+                                        </li>
+                                        <li class="flex items-start"><i data-lucide="check"
+                                                class="w-4 h-4 text-green-500 mr-2 mt-0.5"></i>Supply Chain Management
+                                        </li>
+                                        <li class="flex items-start"><i data-lucide="check"
+                                                class="w-4 h-4 text-green-500 mr-2 mt-0.5"></i>HR Analytics</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Medicine -->
+                <section id="medicine" class="scroll-mt-24">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="bg-red-100 p-2 rounded-lg">
+                            <i data-lucide="heart-pulse" class="w-6 h-6 text-red-600"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold text-gray-900">Medicine & Health</h2>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                        <div class="p-6 border-b border-gray-100 bg-gray-50">
+                            <h3 class="font-bold text-lg text-gray-800">MBBS & Health Sciences</h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid md:grid-cols-2 gap-8">
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-4">Pre-Clinical (Year 1-2)</h4>
+                                    <ul class="space-y-3 text-sm text-gray-600">
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-red-400 mt-1.5 mr-2"></span>Human Anatomy
+                                            & Physiology</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-red-400 mt-1.5 mr-2"></span>Biochemistry
+                                        </li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-red-400 mt-1.5 mr-2"></span>Pathology &
+                                            Microbiology</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-red-400 mt-1.5 mr-2"></span>Pharmacology
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-primary mb-4">Clinical (Year 3-5)</h4>
+                                    <ul class="space-y-3 text-sm text-gray-600">
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-red-400 mt-1.5 mr-2"></span>Internal
+                                            Medicine</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-red-400 mt-1.5 mr-2"></span>General
+                                            Surgery</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-red-400 mt-1.5 mr-2"></span>Pediatrics &
+                                            Gynecology</li>
+                                        <li class="flex items-start"><span
+                                                class="w-2 h-2 rounded-full bg-red-400 mt-1.5 mr-2"></span>1 Year
+                                            Rotational Internship</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Arts -->
+                <section id="arts" class="scroll-mt-24">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="bg-orange-100 p-2 rounded-lg">
+                            <i data-lucide="palette" class="w-6 h-6 text-orange-600"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold text-gray-900">Arts & Humanities</h2>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                        <div class="p-6 border-b border-gray-100 bg-gray-50">
+                            <h3 class="font-bold text-lg text-gray-800">BA (Hons) Liberal Arts</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-6">A flexible curriculum allowing students to major in one field
+                                while exploring others. Majors available in English Literature, History, Psychology, and
+                                Philosophy.</p>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="bg-gray-50 p-4 rounded-xl text-center">
+                                    <h5 class="font-bold text-gray-900 mb-1">Literature</h5>
+                                    <p class="text-xs text-gray-500">World & Classic</p>
+                                </div>
+                                <div class="bg-gray-50 p-4 rounded-xl text-center">
+                                    <h5 class="font-bold text-gray-900 mb-1">History</h5>
+                                    <p class="text-xs text-gray-500">Modern & Ancient</p>
+                                </div>
+                                <div class="bg-gray-50 p-4 rounded-xl text-center">
+                                    <h5 class="font-bold text-gray-900 mb-1">Psychology</h5>
+                                    <p class="text-xs text-gray-500">Clinical & Social</p>
+                                </div>
+                                <div class="bg-gray-50 p-4 rounded-xl text-center">
+                                    <h5 class="font-bold text-gray-900 mb-1">Sociology</h5>
+                                    <p class="text-xs text-gray-500">Urban & Rural</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Engineering -->
+                <section id="engineering" class="scroll-mt-24">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="bg-slate-100 p-2 rounded-lg">
+                            <i data-lucide="settings" class="w-6 h-6 text-slate-600"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold text-gray-900">Civil & Mechanical Engineering</h2>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                        <div class="p-6 border-b border-gray-100 bg-gray-50">
+                            <h3 class="font-bold text-lg text-gray-800">B.Eng. Programs</h3>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-semibold text-primary mb-4">Common First Year</h4>
+                            <p class="text-gray-600 mb-6 text-sm">All engineering students complete a common first year
+                                covering Engineering Mathematics, Physics, Mechanics, and Engineering Drawing.</p>
+
+                            <div class="grid md:grid-cols-2 gap-8 border-t border-gray-100 pt-6">
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-2">Civil Specialization</h4>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li>• Structural Analysis</li>
+                                        <li>• Fluid Mechanics</li>
+                                        <li>• Geotechnical Engineering</li>
+                                        <li>• Environmental Engineering</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-2">Mechanical Specialization</h4>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li>• Thermodynamics</li>
+                                        <li>• Machine Design</li>
+                                        <li>• Robotics & Automation</li>
+                                        <li>• Manufacturing Processes</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-500">
+            <p>&copy; 2024 Sunil University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

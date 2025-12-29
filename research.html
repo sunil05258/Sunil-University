@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#0ea5e9',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-gradient-to-tr from-primary to-secondary p-2 rounded-lg">
+                        <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600">Sunil
+                        University</span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="departments.html"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">Departments</a>
+                    <a href="research.html" class="text-primary font-medium transition-colors">Research</a>
+                    <a href="login.html"
+                        class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-full font-medium shadow-lg hover:shadow-indigo-500/30 transition-all">Portal
+                        Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 bg-sky-900 overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                alt="Research" class="w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-r from-sky-900/90 to-blue-900/80"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-white text-center">
+            <div class="max-w-3xl mx-auto animate-slide-up">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">Innovating for Tomorrow</h1>
+                <p class="text-xl text-sky-100 leading-relaxed mb-10">
+                    At the forefront of discovery. We are dedicated to solving global challenges through cutting-edge
+                    research and interdisciplinary collaboration.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-20">
+
+        <!-- Research Stats -->
+        <section
+            class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center bg-white p-10 rounded-2xl shadow-lg border border-gray-100">
+            <div>
+                <p class="text-4xl font-bold text-sky-600">₹50Cr</p>
+                <p class="text-gray-500">Annual Grants</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-indigo-600">500+</p>
+                <p class="text-gray-500">Publications</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-purple-600">120</p>
+                <p class="text-gray-500">Patents Filed</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-teal-600">15</p>
+                <p class="text-gray-500">Research Centers</p>
+            </div>
+        </section>
+
+        <!-- Focus Areas -->
+        <section>
+            <h2 class="text-3xl font-bold text-gray-900 mb-10 text-center">Centers of Excellence</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Center 1 -->
+                <div
+                    class="bg-gray-50 rounded-2xl p-8 hover:bg-white hover:shadow-xl transition-all duration-300 border border-transparent hover:border-gray-100 group">
+                    <div
+                        class="w-12 h-12 bg-sky-100 rounded-lg flex items-center justify-center mb-6 text-sky-600 group-hover:scale-110 transition-transform">
+                        <i data-lucide="cpu" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">AI & Robotics</h3>
+                    <p class="text-gray-600">Developing autonomous systems and ethical AI frameworks to revolutionize
+                        industries.</p>
+                </div>
+
+                <!-- Center 2 -->
+                <div
+                    class="bg-gray-50 rounded-2xl p-8 hover:bg-white hover:shadow-xl transition-all duration-300 border border-transparent hover:border-gray-100 group">
+                    <div
+                        class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-6 text-green-600 group-hover:scale-110 transition-transform">
+                        <i data-lucide="leaf" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Sustainable Energy</h3>
+                    <p class="text-gray-600">Pioneering green technologies, solar efficiency, and carbon capture
+                        solutions.</p>
+                </div>
+
+                <!-- Center 3 -->
+                <div
+                    class="bg-gray-50 rounded-2xl p-8 hover:bg-white hover:shadow-xl transition-all duration-300 border border-transparent hover:border-gray-100 group">
+                    <div
+                        class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-6 text-red-600 group-hover:scale-110 transition-transform">
+                        <i data-lucide="microscope" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Biomedical Science</h3>
+                    <p class="text-gray-600">Advancing healthcare through drug discovery and genomic research.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Publications -->
+        <section>
+            <h2 class="text-3xl font-bold text-gray-900 mb-10 text-center">Recent Highlights</h2>
+            <div class="space-y-6">
+                <div class="flex flex-col md:flex-row gap-6 bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        class="w-full md:w-48 h-32 object-cover rounded-lg">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 uppercase tracking-wide">Breakthrough</span>
+                        <h3 class="text-xl font-bold mt-1 mb-2">New Nanomaterial for Water Purification Developed</h3>
+                        <p class="text-gray-600 mb-4">A team led by Dr. S. Gupta has created a graphene-based filter
+                            that removes 99.9% of biological contaminants.</p>
+                        <a href="#" class="text-indigo-600 font-medium hover:underline text-sm">Read Full Paper
+                            &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row gap-6 bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        class="w-full md:w-48 h-32 object-cover rounded-lg">
+                    <div>
+                        <span class="text-xs font-bold text-purple-600 uppercase tracking-wide">Collaboration</span>
+                        <h3 class="text-xl font-bold mt-1 mb-2">ISRO Partners with Sunil University for Satellite
+                            Project</h3>
+                        <p class="text-gray-600 mb-4">Students and faculty will design payload systems for the upcoming
+                            mission to study atmospheric changes.</p>
+                        <a href="#" class="text-indigo-600 font-medium hover:underline text-sm">Read News &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Sunil University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

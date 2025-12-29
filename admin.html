@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Sunil University</title>
+    <script>
+        // Security Check
+        if (sessionStorage.getItem('isAdminAuthenticated') !== 'true') {
+            window.location.href = 'admin-login.html';
+        }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-100 font-sans antialiased min-h-screen">
+
+    <!-- Top Navigation -->
+    <nav class="bg-white border-b border-gray-200 px-8 py-4 flex justify-between items-center shadow-sm">
+        <div class="flex items-center space-x-3">
+            <div class="bg-indigo-600 p-2 rounded-lg">
+                <i data-lucide="shield" class="text-white w-5 h-5"></i>
+            </div>
+            <span class="text-xl font-bold text-gray-800">Admin Portal</span>
+        </div>
+        <div class="flex items-center space-x-4">
+            <div class="text-sm text-right hidden sm:block">
+                <p class="font-bold text-gray-900">Administrator</p>
+                <p class="text-xs text-gray-500">IT Department</p>
+            </div>
+            <img src="https://ui-avatars.com/api/?name=Admin&background=4f46e5&color=fff"
+                class="w-10 h-10 rounded-full border-2 border-indigo-100">
+            <button onclick="logout()"
+                class="flex items-center space-x-2 text-gray-500 hover:text-red-600 px-3 py-2 rounded-lg hover:bg-red-50 transition-colors"
+                title="Logout">
+                <span class="font-medium text-sm">Logout</span>
+                <i data-lucide="log-out" class="w-4 h-4"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+
+        <!-- Stats Row -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-500">Total Students</p>
+                    <p class="text-3xl font-bold text-gray-900 mt-1" id="total-count">0</p>
+                </div>
+                <div class="p-3 bg-indigo-50 rounded-xl text-indigo-600">
+                    <i data-lucide="users" class="w-6 h-6"></i>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-500">New Today</p>
+                    <p class="text-3xl font-bold text-gray-900 mt-1">0</p>
+                </div>
+                <div class="p-3 bg-green-50 rounded-xl text-green-600">
+                    <i data-lucide="trending-up" class="w-6 h-6"></i>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-500">Pending Actions</p>
+                    <p class="text-3xl font-bold text-gray-900 mt-1">0</p>
+                </div>
+                <div class="p-3 bg-orange-50 rounded-xl text-orange-600">
+                    <i data-lucide="alert-circle" class="w-6 h-6"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Data Table -->
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+            <div class="p-6 border-b border-gray-100 flex justify-between items-center">
+                <h2 class="text-lg font-bold text-gray-900">Registered Students</h2>
+                <div class="space-x-2">
+                    <button onclick="clearDatabase()"
+                        class="text-red-600 hover:bg-red-50 px-4 py-2 rounded-lg text-sm font-medium transition-colors">
+                        Clear Database
+                    </button>
+                    <button
+                        class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-indigo-700 transition-colors">
+                        Export CSV
+                    </button>
+                </div>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead class="bg-gray-50 text-gray-500 text-xs uppercase font-semibold">
+                        <tr>
+                            <th class="px-6 py-4">Name</th>
+                            <th class="px-6 py-4">Email</th>
+                            <th class="px-6 py-4">Phone</th>
+                            <th class="px-6 py-4">DOB</th>
+                            <th class="px-6 py-4">Date Joined</th>
+                            <th class="px-6 py-4">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="student-table" class="divide-y divide-gray-100 text-sm">
+                        <!-- Data will be populated here -->
+                    </tbody>
+                </table>
+            </div>
+            <div id="empty-state" class="hidden p-12 text-center text-gray-500">
+                <i data-lucide="inbox" class="w-10 h-10 mx-auto mb-4 text-gray-300"></i>
+                <p>No records found.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+        renderTable();
+
+        function renderTable() {
+            const tableBody = document.getElementById('student-table');
+            const emptyState = document.getElementById('empty-state');
+            const totalCount = document.getElementById('total-count');
+
+            // Get data from local storage
+            const data = JSON.parse(localStorage.getItem('student_database') || '[]');
+
+            totalCount.innerText = data.length;
+
+            if (data.length === 0) {
+                tableBody.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            } else {
+                emptyState.classList.add('hidden');
+            }
+
+            tableBody.innerHTML = data.map((student) => `
+                <tr class="hover:bg-gray-50 cursor-pointer transition-colors">
+                    <td class="px-6 py-4 flex items-center space-x-3">
+                         <div class="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-700 font-bold text-xs">
+                            ${student.name.charAt(0)}
+                        </div>
+                        <span class="font-medium text-gray-900">${student.name}</span>
+                    </td>
+                    <td class="px-6 py-4 text-gray-600">${student.email}</td>
+                    <td class="px-6 py-4 text-gray-600">${student.phone}</td>
+                    <td class="px-6 py-4 text-gray-600">${student.dob}</td>
+                    <td class="px-6 py-4 text-gray-500">${new Date(student.timestamp).toLocaleDateString()}</td>
+                    <td class="px-6 py-4">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                            Verified
+                        </span>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function clearDatabase() {
+            if (confirm('Are you sure you want to delete all student records? This cannot be undone.')) {
+                localStorage.removeItem('student_database');
+                renderTable();
+            }
+        }
+
+        function logout() {
+            sessionStorage.removeItem('isAdminAuthenticated');
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+
+</html>

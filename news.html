@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Events | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-gradient-to-tr from-primary to-secondary p-2 rounded-lg">
+                        <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600">Sunil
+                        University</span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="about.html"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">About</a>
+                    <a href="connect.html"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">Connect</a>
+                    <a href="news.html" class="text-primary font-medium transition-colors">News</a>
+                    <a href="login.html"
+                        class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-full font-medium shadow-lg hover:shadow-indigo-500/30 transition-all">Portal
+                        Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 space-y-16">
+
+        <!-- Header -->
+        <div class="flex justify-between items-end border-b border-gray-200 pb-8">
+            <div>
+                <h1 class="text-4xl font-serif font-bold text-gray-900 mb-2">Campus News</h1>
+                <p class="text-gray-500">Latest updates, research breakthroughs, and student achievements.</p>
+            </div>
+            <div class="text-sm text-gray-400" id="current-date">
+                <!-- Date inserted by JS -->
+            </div>
+        </div>
+
+        <!-- Featured News (Automatic Slider) -->
+        <section class="relative h-[500px] rounded-3xl overflow-hidden shadow-2xl group">
+            <div id="news-slider" class="h-full w-full relative">
+                <!-- Slide 1 -->
+                <div class="news-slide absolute inset-0 transition-opacity duration-1000 opacity-100">
+                    <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc254977?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                        class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-12 text-white max-w-4xl animate-slide-up">
+                        <span
+                            class="bg-indigo-600 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wide mb-4 inline-block">Academic</span>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">University Ranks Top 10 in Medical
+                            Research Innovation</h2>
+                        <p class="text-gray-200 text-lg mb-6 line-clamp-2">Sunil University has been recognized globally
+                            for its groundbreaking work in stem cell therapy and genomic medicine...</p>
+                        <a href="#"
+                            class="text-white border-b-2 border-white/30 hover:border-white pb-1 font-bold transition-all">Read
+                            Full Story &rarr;</a>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="news-slide absolute inset-0 transition-opacity duration-1000 opacity-0">
+                    <img src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                        class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-12 text-white max-w-4xl">
+                        <span
+                            class="bg-pink-600 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wide mb-4 inline-block">Campus
+                            Life</span>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">New Student Center Opens with
+                            State-of-the-Art Facilities</h2>
+                        <p class="text-gray-200 text-lg mb-6 line-clamp-2">The 50,000 sq.ft facility includes a digital
+                            library, gaming zones, and collaborative workspaces for students.</p>
+                        <a href="#"
+                            class="text-white border-b-2 border-white/30 hover:border-white pb-1 font-bold transition-all">Read
+                            Full Story &rarr;</a>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="news-slide absolute inset-0 transition-opacity duration-1000 opacity-0">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                        class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-12 text-white max-w-4xl">
+                        <span
+                            class="bg-green-600 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wide mb-4 inline-block">Sustainability</span>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">Campus Goes 100% Solar Powered
+                            This Month</h2>
+                        <p class="text-gray-200 text-lg mb-6 line-clamp-2">A major milestone in our 'Green Campus 2030'
+                            initiative has been achieved with the installation of new solar grids.</p>
+                        <a href="#"
+                            class="text-white border-b-2 border-white/30 hover:border-white pb-1 font-bold transition-all">Read
+                            Full Story &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="absolute bottom-12 right-12 flex space-x-4">
+                <button onclick="changeSlide(-1)"
+                    class="w-12 h-12 rounded-full border border-white/30 text-white flex items-center justify-center hover:bg-white hover:text-gray-900 transition-all shadow-lg backdrop-blur-sm">
+                    <i data-lucide="chevron-left" class="w-6 h-6"></i>
+                </button>
+                <button onclick="changeSlide(1)"
+                    class="w-12 h-12 rounded-full border border-white/30 text-white flex items-center justify-center hover:bg-white hover:text-gray-900 transition-all shadow-lg backdrop-blur-sm">
+                    <i data-lucide="chevron-right" class="w-6 h-6"></i>
+                </button>
+            </div>
+            <!-- Progress Bar -->
+            <div class="absolute bottom-0 left-0 h-1 bg-white/10 w-full">
+                <div id="progress-bar" class="h-full bg-secondary w-0 transition-all duration-[5000ms] ease-linear">
+                </div>
+            </div>
+        </section>
+
+        <!-- News Grid -->
+        <section class="grid md:grid-cols-3 gap-8">
+            <!-- Article 1 -->
+            <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all group">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1427504746696-ea5abcccf032?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold text-gray-400 mb-2 block">Oct 12, 2024</span>
+                    <h3 class="font-bold text-lg text-gray-900 mb-3 group-hover:text-indigo-600 transition-colors">
+                        Annual "Tech-Fest" registrations open for all departments</h3>
+                    <a href="#" class="text-indigo-600 font-medium text-sm hover:underline">Read More</a>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all group">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold text-gray-400 mb-2 block">Sep 28, 2024</span>
+                    <h3 class="font-bold text-lg text-gray-900 mb-3 group-hover:text-indigo-600 transition-colors">
+                        Business School partners with Fortune 500 companies</h3>
+                    <a href="#" class="text-indigo-600 font-medium text-sm hover:underline">Read More</a>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all group">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold text-gray-400 mb-2 block">Sep 15, 2024</span>
+                    <h3 class="font-bold text-lg text-gray-900 mb-3 group-hover:text-indigo-600 transition-colors">
+                        Alumni Meet 2024 scheduled for December 15th</h3>
+                    <a href="#" class="text-indigo-600 font-medium text-sm hover:underline">Read More</a>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Sunil University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Automatic News Slider
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.news-slide');
+        const progressBar = document.getElementById('progress-bar');
+        const intervalTime = 5000;
+        let slideInterval;
+
+        // Set Date
+        const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('en-US', dateOptions);
+
+        function showSlide(index) {
+            // Reset all slides
+            slides.forEach(slide => {
+                slide.style.opacity = '0';
+                slide.style.zIndex = '0';
+            });
+
+            // Handle wrap around
+            if (index >= slides.length) currentSlide = 0;
+            if (index < 0) currentSlide = slides.length - 1;
+
+            // Show current
+            slides[currentSlide].style.opacity = '1';
+            slides[currentSlide].style.zIndex = '10';
+
+            // Restart progress bar animation
+            resetProgressBar();
+        }
+
+        function nextSlide() {
+            currentSlide++;
+            showSlide(currentSlide);
+        }
+
+        function changeSlide(n) {
+            currentSlide += n;
+            showSlide(currentSlide);
+            resetTimer();
+        }
+
+        function resetProgressBar() {
+            progressBar.style.transition = 'none';
+            progressBar.style.width = '0%';
+            setTimeout(() => {
+                progressBar.style.transition = `width ${intervalTime}ms linear`;
+                progressBar.style.width = '100%';
+            }, 50);
+        }
+
+        function resetTimer() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(nextSlide, intervalTime);
+            resetProgressBar();
+        }
+
+        // Start
+        showSlide(0);
+        resetTimer();
+
+    </script>
+</body>
+
+</html>

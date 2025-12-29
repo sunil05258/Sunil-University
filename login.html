@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Login | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 font-sans antialiased h-screen flex items-center justify-center">
+
+    <div class="w-full max-w-md bg-white rounded-2xl shadow-xl overflow-hidden p-8 m-4">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <div
+                class="inline-flex items-center justify-center w-12 h-12 bg-indigo-100 rounded-xl mb-4 text-indigo-600">
+                <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+            </div>
+            <h1 class="text-2xl font-bold text-gray-900">Studnet Portal</h1>
+            <p class="text-gray-500 text-sm mt-2">Sign in to access your dashboard</p>
+        </div>
+
+        <!-- Login Form -->
+        <form class="space-y-6"
+            onsubmit="event.preventDefault(); alert('Login simulated! Redirecting...'); window.location.href='index.html';">
+            <div>
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Student ID or Email</label>
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                        <i data-lucide="user" class="w-5 h-5"></i>
+                    </div>
+                    <input type="email" id="email"
+                        class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-xl focus:ring-indigo-500 focus:border-indigo-500 transition-colors"
+                        placeholder="student@suniluniversity.edu" required>
+                </div>
+            </div>
+
+            <div>
+                <div class="flex items-center justify-between mb-2">
+                    <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+                    <a href="#" class="text-sm font-medium text-indigo-600 hover:text-indigo-500">Forgot password?</a>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                        <i data-lucide="lock" class="w-5 h-5"></i>
+                    </div>
+                    <input type="password" id="password"
+                        class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-xl focus:ring-indigo-500 focus:border-indigo-500 transition-colors"
+                        placeholder="••••••••" required>
+                </div>
+            </div>
+
+            <button type="submit"
+                class="w-full flex justify-center py-3 px-4 border border-transparent rounded-xl shadow-sm text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-all transform hover:-translate-y-0.5">
+                Sign In
+            </button>
+        </form>
+
+        <!-- Footer -->
+        <div class="mt-8 pt-6 border-t border-gray-100 text-center">
+            <p class="text-sm text-gray-500 mb-4">
+                Not registered yet? <a href="register.html"
+                    class="font-medium text-indigo-600 hover:text-indigo-500">Create new account</a>
+            </p>
+            <div class="mt-8">
+                <a href="index.html"
+                    class="inline-flex items-center text-sm text-gray-400 hover:text-gray-600 transition-colors">
+                    <i data-lucide="arrow-left" class="w-4 h-4 mr-1"></i> Back to Home
+                </a>
+            </div>
+            <div class="mt-4">
+                <a href="admin-login.html" class="text-xs text-indigo-300 hover:text-indigo-500 transition-colors">Admin
+                    Login</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

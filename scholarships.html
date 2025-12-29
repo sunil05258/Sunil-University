@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholarships | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#f59e0b', // Gold for scholarship
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-gradient-to-tr from-primary to-secondary p-2 rounded-lg">
+                        <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600">Sunil
+                        University</span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="admissions.html"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">Admissions</a>
+                    <a href="scholarships.html" class="text-primary font-medium transition-colors">Scholarships</a>
+                    <a href="login.html"
+                        class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-full font-medium shadow-lg hover:shadow-indigo-500/30 transition-all">Portal
+                        Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 bg-yellow-900 overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1627556704290-2b1f5853ff78?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                alt="Graduation" class="w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-r from-yellow-900/90 to-orange-900/80"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-white text-center">
+            <div class="max-w-3xl mx-auto animate-slide-up">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">Investing in Your Future</h1>
+                <p class="text-xl text-yellow-100 leading-relaxed mb-10">
+                    We believe financial barriers should not prevent talented students from achieving their dreams.
+                    Explore our wide range of scholarships and financial aid programs.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-20">
+
+        <!-- Scholarship Types -->
+        <section class="grid md:grid-cols-3 gap-8">
+            <div
+                class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-yellow-500 hover:-translate-y-2 transition-transform duration-300">
+                <div class="bg-yellow-100 w-14 h-14 rounded-full flex items-center justify-center mb-6">
+                    <i data-lucide="award" class="text-yellow-600 w-8 h-8"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Merit Scholarships</h3>
+                <p class="text-gray-600 mb-6">Awarded to students with outstanding academic records. Up to 100% tuition
+                    waiver for top 5% of applicants.</p>
+                <ul class="text-sm text-gray-500 space-y-2">
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> GPA >
+                        3.8/4.0</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Top
+                        Rank in Entrance</li>
+                </ul>
+            </div>
+
+            <div
+                class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-500 hover:-translate-y-2 transition-transform duration-300">
+                <div class="bg-blue-100 w-14 h-14 rounded-full flex items-center justify-center mb-6">
+                    <i data-lucide="globe" class="text-blue-600 w-8 h-8"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Sports & Cultural</h3>
+                <p class="text-gray-600 mb-6">For students who excel in sports or arts at the national or international
+                    level.</p>
+                <ul class="text-sm text-gray-500 space-y-2">
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i>
+                        National Level Medalist</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i>
+                        Portfolio/Audition</li>
+                </ul>
+            </div>
+
+            <div
+                class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-green-500 hover:-translate-y-2 transition-transform duration-300">
+                <div class="bg-green-100 w-14 h-14 rounded-full flex items-center justify-center mb-6">
+                    <i data-lucide="heart-handshake" class="text-green-600 w-8 h-8"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Need-Based Aid</h3>
+                <p class="text-gray-600 mb-6">Financial assistance for students from economically weaker backgrounds.
+                </p>
+                <ul class="text-sm text-gray-500 space-y-2">
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Income
+                        Certificate</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Asset
+                        Declaration</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Application Timeline -->
+        <section class="bg-gray-50 rounded-3xl p-10">
+            <h2 class="text-3xl font-bold text-gray-900 mb-10 text-center">Application Timeline</h2>
+            <div class="relative">
+                <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gray-200"></div>
+
+                <div class="relative z-10 flex flex-col space-y-12">
+                    <!-- Event 1 -->
+                    <div class="flex items-center justify-between w-full">
+                        <div class="w-5/12 text-right">
+                            <h4 class="font-bold text-lg text-indigo-600">February 15, 2026</h4>
+                            <p class="font-bold">Applications Open</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-indigo-600 border-4 border-white shadow"></div>
+                        <div class="w-5/12">
+                            <p class="text-gray-600 text-sm">Portal opens for all merit and need-based scholarship
+                                applications.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="flex items-center justify-between w-full">
+                        <div class="w-5/12 text-right">
+                            <p class="text-gray-600 text-sm">Last date to submit documents and income proofs.</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-indigo-600 border-4 border-white shadow"></div>
+                        <div class="w-5/12">
+                            <h4 class="font-bold text-lg text-indigo-600">April 30, 2026</h4>
+                            <p class="font-bold">Submission Deadline</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="flex items-center justify-between w-full">
+                        <div class="w-5/12 text-right">
+                            <h4 class="font-bold text-lg text-indigo-600">June 15, 2026</h4>
+                            <p class="font-bold">Awards Announced</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-indigo-600 border-4 border-white shadow"></div>
+                        <div class="w-5/12">
+                            <p class="text-gray-600 text-sm">Successful applicants will be notified via email.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Sunil University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

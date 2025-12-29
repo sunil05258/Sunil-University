@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-md transition-all duration-300"
+        id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-gradient-to-tr from-primary to-secondary p-2 rounded-lg">
+                        <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600">Sunil
+                        University</span>
+                </a>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="index.html#about"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">About</a>
+                    <a href="departments.html" class="text-primary font-medium transition-colors">Departments</a>
+                    <a href="index.html#news"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">News</a>
+                    <a href="login.html"
+                        class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-full font-medium transition-all transform hover:scale-105 shadow-lg shadow-indigo-500/30">
+                        Portal Login
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-gray-900 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
+            <div class="px-4 pt-2 pb-4 space-y-1 shadow-lg">
+                <a href="index.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Home</a>
+                <a href="index.html#about"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">About</a>
+                <a href="departments.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-primary bg-indigo-50">Departments</a>
+                <a href="index.html#news"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">News</a>
+                <div class="mt-4 px-3">
+                    <a href="login.html"
+                        class="block text-center w-full bg-indigo-600 text-white px-5 py-3 rounded-xl font-medium shadow-md">Portal
+                        Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="bg-indigo-900 pt-32 pb-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                alt="University" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-indigo-900/80 to-indigo-900/90"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-6 animate-slide-up">Academic Departments</h1>
+            <p class="text-xl text-indigo-100 max-w-2xl mx-auto animate-slide-up" style="animation-delay: 0.2s">
+                Discover your passion and pursue excellence across our diverse range of faculties and research centers.
+            </p>
+        </div>
+    </header>
+
+    <!-- Departments List -->
+    <main class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Computer Science -->
+        <section id="cse" class="mb-20 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1">
+                <div
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-blue-100 text-blue-600 text-sm font-medium mb-4">
+                    <i data-lucide="cpu" class="w-4 h-4 mr-2"></i> Technology & Innovation
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Computer Science & Engineering</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    Our Computer Science department is at the forefront of technological innovation. From Artificial
+                    Intelligence and Machine Learning to Cybersecurity and Software Engineering, we prepare students to
+                    build the future. Our labs are equipped with state-of-the-art hardware, and our curriculum is
+                    constantly evolving to match industry trends.
+                </p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Specializations in AI, Data Science, and Web Development</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Partnerships with top tech giants like Google and Microsoft</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">100% placement record for the last 5 years</span>
+                    </li>
+                </ul>
+                <a href="cse.html" class="inline-flex items-center text-indigo-600 font-semibold hover:text-indigo-700">
+                    View Department Site <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                </a>
+            </div>
+            <div
+                class="order-1 lg:order-2 rounded-2xl overflow-hidden shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                <img src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Computer Science" class="w-full h-full object-cover">
+            </div>
+        </section>
+
+        <!-- Business -->
+        <section id="business" class="mb-20 grid lg:grid-cols-2 gap-12 items-center">
+            <div
+                class="rounded-2xl overflow-hidden shadow-2xl -rotate-1 hover:rotate-0 transition-transform duration-500">
+                <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Business School" class="w-full h-full object-cover">
+            </div>
+            <div>
+                <div
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-purple-100 text-purple-600 text-sm font-medium mb-4">
+                    <i data-lucide="briefcase" class="w-4 h-4 mr-2"></i> Leadership & Management
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">School of Business & Economics</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    Developing the next generation of global leaders. Our Business School offers comprehensive programs
+                    in Finance, Marketing, Entrepreneurship, and International Business. We focus on case-study based
+                    learning and real-world problem solving.
+                </p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">AACSB Accredited Programs</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Incubation center for student startups</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Global exchange programs with universities in 30+ countries</span>
+                    </li>
+                </ul>
+                <a href="curriculum.html#business"
+                    class="inline-flex items-center text-indigo-600 font-semibold hover:text-indigo-700">
+                    View Curriculum <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Medicine -->
+        <section id="medicine" class="mb-20 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1">
+                <div
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-red-100 text-red-600 text-sm font-medium mb-4">
+                    <i data-lucide="heart-pulse" class="w-4 h-4 mr-2"></i> Health & Care
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Medicine & Health Sciences</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    Dedicated to improving human health through education, research, and patient care. Our medical
+                    school combines rigorous academic training with extensive clinical experience at our affiliated
+                    hospitals.
+                </p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">State-of-the-art simulation labs</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Funding for student-led research projects</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Community outreach programs</span>
+                    </li>
+                </ul>
+                <a href="curriculum.html#medicine"
+                    class="inline-flex items-center text-indigo-600 font-semibold hover:text-indigo-700">
+                    View Curriculum <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                </a>
+            </div>
+            <div
+                class="order-1 lg:order-2 rounded-2xl overflow-hidden shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Medicine" class="w-full h-full object-cover">
+            </div>
+        </section>
+
+        <!-- Arts -->
+        <section id="arts" class="mb-20 grid lg:grid-cols-2 gap-12 items-center">
+            <div
+                class="rounded-2xl overflow-hidden shadow-2xl -rotate-1 hover:rotate-0 transition-transform duration-500">
+                <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Arts" class="w-full h-full object-cover">
+            </div>
+            <div>
+                <div
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-orange-100 text-orange-600 text-sm font-medium mb-4">
+                    <i data-lucide="palette" class="w-4 h-4 mr-2"></i> Creativity & Expression
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Faculty of Arts & Humanities</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    Fostering creativity, critical thinking, and cultural understanding. From Fine Arts and Design to
+                    History, Literature, and Philosophy, we offer a rich environment for intellectual growth and
+                    artistic expression.
+                </p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Annual art exhibitions and literary festivals</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Modern studios and performance spaces</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Distinguished alumni in media and arts</span>
+                    </li>
+                </ul>
+                <a href="curriculum.html#arts"
+                    class="inline-flex items-center text-indigo-600 font-semibold hover:text-indigo-700">
+                    View Curriculum <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Engineering -->
+        <section id="engineering" class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1">
+                <div
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-sm font-medium mb-4">
+                    <i data-lucide="settings" class="w-4 h-4 mr-2"></i> Innovative Solutions
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Civil & Mechanical Engineering</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    Designing the infrastructure of tomorrow. Our Engineering programs focus on sustainable design,
+                    robotics, and advanced materials. We emphasize hands-on learning through workshops and industrial
+                    visits.
+                </p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Robotics and automation labs</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Collaboration with automotive and construction industries</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 shrink-0 mt-0.5"></i>
+                        <span class="text-gray-700">Green energy research initiatives</span>
+                    </li>
+                </ul>
+                <a href="curriculum.html#engineering"
+                    class="inline-flex items-center text-indigo-600 font-semibold hover:text-indigo-700">
+                    View Curriculum <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                </a>
+            </div>
+            <div
+                class="order-1 lg:order-2 rounded-2xl overflow-hidden shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Engineering" class="w-full h-full object-cover">
+            </div>
+        </section>
+
+    </main>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl p-10 md:p-16 text-center shadow-xl border border-gray-100">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Not sure which path to choose?</h2>
+                <p class="text-gray-600 text-lg mb-8 max-w-2xl mx-auto">
+                    Our academic counselors are here to help you find the perfect program that aligns with your
+                    interests and career goals.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#"
+                        class="bg-indigo-600 text-white font-bold px-8 py-3 rounded-xl hover:bg-indigo-700 transition-colors shadow-lg shadow-indigo-500/30">
+                        Book a Counseling Session
+                    </a>
+                    <a href="#"
+                        class="bg-white text-gray-700 border border-gray-300 font-bold px-8 py-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        Download Brochure
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-gray-800 pb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="bg-gradient-to-tr from-primary to-secondary p-1.5 rounded-lg">
+                            <i data-lucide="graduation-cap" class="text-white w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-bold text-white">Sunil University</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Empowering students to achieve their dreams through world-class education and innovation.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-indigo-400 transition-colors">Admissions</a></li>
+                        <li><a href="#" class="hover:text-indigo-400 transition-colors">Campus Life</a></li>
+                        <li><a href="#" class="hover:text-indigo-400 transition-colors">Scholarships</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6">Departments</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#cse" class="hover:text-indigo-400 transition-colors">Computer Science</a></li>
+                        <li><a href="#business" class="hover:text-indigo-400 transition-colors">Business & Economics</a>
+                        </li>
+                        <li><a href="#medicine" class="hover:text-indigo-400 transition-colors">Medicine & Health</a>
+                        </li>
+                        <li><a href="#engineering" class="hover:text-indigo-400 transition-colors">Engineering</a></li>
+                        <li><a href="#arts" class="hover:text-indigo-400 transition-colors">Arts & Humanities</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6">Contact</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start">
+                            <i data-lucide="map-pin" class="w-5 h-5 mr-3 text-indigo-500 shrink-0"></i>
+                            <span>123 University Ave,<br>Innovation City, ST 12345</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-lucide="phone" class="w-5 h-5 mr-3 text-indigo-500 shrink-0"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-lucide="mail" class="w-5 h-5 mr-3 text-indigo-500 shrink-0"></i>
+                            <span>info@suniluniversity.edu</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2024 Sunil University. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

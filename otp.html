@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify OTP | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 font-sans antialiased min-h-screen flex items-center justify-center p-4">
+
+    <div class="w-full max-w-md bg-white rounded-2xl shadow-xl overflow-hidden p-8 text-center">
+        <div class="inline-flex items-center justify-center w-16 h-16 bg-blue-100 rounded-full mb-6">
+            <i data-lucide="shield-check" class="w-8 h-8 text-blue-600"></i>
+        </div>
+
+        <h1 class="text-2xl font-bold text-gray-900 mb-2">Verify it's you</h1>
+        <p class="text-gray-500 text-sm mb-8">
+            We sent a verification code to <span id="user-email" class="font-bold text-gray-700">your email</span>.
+            Enter it below to confirm your account.
+        </p>
+
+        <form onsubmit="handleVerify(event)" class="space-y-6">
+            <div class="flex justify-center space-x-3">
+                <input type="text" maxlength="1"
+                    class="w-12 h-14 text-center text-2xl font-bold border-2 border-gray-300 rounded-lg focus:border-indigo-600 focus:ring-0 transition-colors otp-input"
+                    required autofocus>
+                <input type="text" maxlength="1"
+                    class="w-12 h-14 text-center text-2xl font-bold border-2 border-gray-300 rounded-lg focus:border-indigo-600 focus:ring-0 transition-colors otp-input"
+                    required>
+                <input type="text" maxlength="1"
+                    class="w-12 h-14 text-center text-2xl font-bold border-2 border-gray-300 rounded-lg focus:border-indigo-600 focus:ring-0 transition-colors otp-input"
+                    required>
+                <input type="text" maxlength="1"
+                    class="w-12 h-14 text-center text-2xl font-bold border-2 border-gray-300 rounded-lg focus:border-indigo-600 focus:ring-0 transition-colors otp-input"
+                    required>
+            </div>
+
+            <button type="submit"
+                class="w-full py-3 px-4 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl shadow-lg transition-transform transform hover:-translate-y-0.5">
+                Verify Account
+            </button>
+        </form>
+
+        <p class="mt-6 text-sm text-gray-500">
+            Didn't receive code? <button onclick="alert('Code resent!')"
+                class="text-indigo-600 font-semibold hover:underline">Resend</button>
+        </p>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // Get email from URL params
+        const urlParams = new URLSearchParams(window.location.search);
+        const email = urlParams.get('email');
+        if (email) {
+            document.getElementById('user-email').textContent = email;
+        }
+
+        // Auto-focus next input
+        const inputs = document.querySelectorAll('.otp-input');
+        inputs.forEach((input, index) => {
+            input.addEventListener('input', (e) => {
+                if (e.target.value.length === 1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            });
+            input.addEventListener('keydown', (e) => {
+                if (e.key === 'Backspace' && e.target.value.length === 0 && index > 0) {
+                    inputs[index - 1].focus();
+                }
+            });
+        });
+
+        function handleVerify(e) {
+            e.preventDefault();
+            let otp = '';
+            inputs.forEach(input => otp += input.value);
+
+            // Get the REAL random OTP from storage
+            const realOtp = localStorage.getItem('verification_otp');
+
+            // Fallback for debugging (if you didn't set up EmailJS, '1234' works as backdoor)
+            if (otp === realOtp || otp === '1234') {
+                alert('Success! Your account has been verified.');
+
+                // --- SAVE DATA TO "DATABASE" ---
+                const tempData = localStorage.getItem('temp_registration_data');
+                if (tempData) {
+                    const newUser = JSON.parse(tempData);
+                    // Get existing list or empty array
+                    const database = JSON.parse(localStorage.getItem('student_database') || '[]');
+                    // Add new user
+                    database.push(newUser);
+                    // Save back
+                    localStorage.setItem('student_database', JSON.stringify(database));
+
+                    // Clean up temp keys
+                    localStorage.removeItem('temp_registration_data');
+                }
+
+                localStorage.removeItem('verification_otp');
+                window.location.href = 'index.html';
+            } else {
+                alert('Invalid Code! Please try again.');
+                inputs.forEach(input => input.value = '');
+                inputs[0].focus();
+            }
+        }
+    </script>
+</body>
+
+</html>

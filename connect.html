@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-gradient-to-tr from-primary to-secondary p-2 rounded-lg">
+                        <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600">Sunil
+                        University</span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="about.html"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">About</a>
+                    <a href="connect.html" class="text-primary font-medium transition-colors">Connect</a>
+                    <a href="news.html" class="text-gray-600 hover:text-primary font-medium transition-colors">News</a>
+                    <a href="login.html"
+                        class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-full font-medium shadow-lg hover:shadow-indigo-500/30 transition-all">Portal
+                        Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 bg-rose-900 overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                alt="Connect" class="w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-r from-rose-900/90 to-pink-900/80"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-white text-center">
+            <div class="max-w-3xl mx-auto animate-slide-up">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">Stay Connected</h1>
+                <p class="text-xl text-rose-100 leading-relaxed mb-10">
+                    Join our vibrant online community, reconnect with old batchmates, and stay updated with the latest
+                    university happenings.
+                </p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#social"
+                        class="bg-white text-rose-600 px-8 py-3 rounded-full font-bold hover:bg-rose-50 transition-colors shadow-lg">Social
+                        Media</a>
+                    <a href="#alumni"
+                        class="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white/10 transition-colors">Alumni
+                        Network</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-20">
+
+        <!-- Social Media Hub -->
+        <section id="social" class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-8">Follow Us</h2>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="#"
+                    class="group flex flex-col items-center bg-blue-50 p-6 rounded-2xl w-40 hover:bg-blue-600 hover:shadow-xl transition-all duration-300">
+                    <i data-lucide="facebook"
+                        class="w-10 h-10 text-blue-600 mb-2 group-hover:text-white transition-colors"></i>
+                    <span class="font-bold text-gray-700 group-hover:text-white">Facebook</span>
+                    <span class="text-xs text-blue-400 group-hover:text-blue-200">25k Followers</span>
+                </a>
+                <a href="#"
+                    class="group flex flex-col items-center bg-sky-50 p-6 rounded-2xl w-40 hover:bg-sky-500 hover:shadow-xl transition-all duration-300">
+                    <i data-lucide="twitter"
+                        class="w-10 h-10 text-sky-500 mb-2 group-hover:text-white transition-colors"></i>
+                    <span class="font-bold text-gray-700 group-hover:text-white">Twitter</span>
+                    <span class="text-xs text-sky-400 group-hover:text-sky-200">18k Followers</span>
+                </a>
+                <a href="#"
+                    class="group flex flex-col items-center bg-pink-50 p-6 rounded-2xl w-40 hover:bg-pink-600 hover:shadow-xl transition-all duration-300">
+                    <i data-lucide="instagram"
+                        class="w-10 h-10 text-pink-600 mb-2 group-hover:text-white transition-colors"></i>
+                    <span class="font-bold text-gray-700 group-hover:text-white">Instagram</span>
+                    <span class="text-xs text-pink-400 group-hover:text-pink-200">40k Followers</span>
+                </a>
+                <a href="#"
+                    class="group flex flex-col items-center bg-blue-50 p-6 rounded-2xl w-40 hover:bg-blue-700 hover:shadow-xl transition-all duration-300">
+                    <i data-lucide="linkedin"
+                        class="w-10 h-10 text-blue-700 mb-2 group-hover:text-white transition-colors"></i>
+                    <span class="font-bold text-gray-700 group-hover:text-white">LinkedIn</span>
+                    <span class="text-xs text-blue-400 group-hover:text-blue-200">15k Alumni</span>
+                </a>
+                <a href="#"
+                    class="group flex flex-col items-center bg-red-50 p-6 rounded-2xl w-40 hover:bg-red-600 hover:shadow-xl transition-all duration-300">
+                    <i data-lucide="youtube"
+                        class="w-10 h-10 text-red-600 mb-2 group-hover:text-white transition-colors"></i>
+                    <span class="font-bold text-gray-700 group-hover:text-white">YouTube</span>
+                    <span class="text-xs text-red-400 group-hover:text-red-200">10k Subs</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Alumni Network -->
+        <section id="alumni" class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    class="rounded-3xl shadow-2xl w-full">
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">Alumni Network</h2>
+                <p class="text-gray-600 leading-relaxed mb-8">
+                    Our graduates are making waves across the globe. From Silicon Valley to the United Nations, the
+                    Sunil University Alumni Network is a powerful resource for mentorship, career growth, and lifelong
+                    friendships.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-center">
+                        <div
+                            class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mr-4 text-indigo-600">
+                            <i data-lucide="user-plus" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Mentorship Programs</h4>
+                            <p class="text-sm text-gray-500">Connect with seniors in your field.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div
+                            class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mr-4 text-indigo-600">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Reunions & Meetups</h4>
+                            <p class="text-sm text-gray-500">Annual gatherings in major cities worldwide.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="alumni-portal.html"
+                    class="inline-block mt-8 bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-full transition-colors">
+                    Access Alumni Portal
+                </a>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="bg-gray-900 rounded-3xl p-12 text-center relative overflow-hidden">
+            <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10">
+            </div>
+            <div class="relative z-10">
+                <h2 class="text-3xl font-bold text-white mb-4">Subscribe to our Newsletter</h2>
+                <p class="text-gray-400 mb-8 max-w-xl mx-auto">Get the latest news, research updates, and event
+                    invitations delivered straight to your inbox.</p>
+                <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                    <input type="email" placeholder="Email Address"
+                        class="flex-1 px-6 py-4 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    <button type="button" onclick="alert('Subscribed successfully!')"
+                        class="bg-indigo-600 text-white font-bold px-8 py-4 rounded-xl hover:bg-indigo-700 transition-colors">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Sunil University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

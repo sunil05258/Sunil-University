@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+            (function () {
+                // REPLACE WITH YOUR PUBLIC KEY
+                // e.g., emailjs.init("user_xxxxxxxxxxxx");
+                // You can get this from your EmailJS Account > Account > Public Key
+                emailjs.init("8WbwBc6VSCvmaOS-l");
+            })();
+    </script>
+</head>
+
+<body class="bg-gray-50 font-sans antialiased min-h-screen flex items-center justify-center p-4">
+
+    <div class="w-full max-w-lg bg-white rounded-2xl shadow-xl overflow-hidden p-8">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-2xl font-bold text-gray-900">Create New Account</h1>
+            <p class="text-gray-500 text-sm mt-2">Join Sunil University Portal</p>
+        </div>
+
+        <!-- Registration Form -->
+        <form class="space-y-5" onsubmit="handleRegister(event)">
+            <!-- Name -->
+            <div>
+                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                        <i data-lucide="user" class="w-5 h-5"></i>
+                    </div>
+                    <input type="text" id="name" name="to_name"
+                        class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-xl focus:ring-indigo-500 focus:border-indigo-500 transition-colors"
+                        placeholder="John Doe" required>
+                </div>
+            </div>
+
+            <!-- DOB -->
+            <div>
+                <label for="dob" class="block text-sm font-medium text-gray-700 mb-1">Date of Birth</label>
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                        <i data-lucide="calendar" class="w-5 h-5"></i>
+                    </div>
+                    <input type="date" id="dob"
+                        class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-xl focus:ring-indigo-500 focus:border-indigo-500 transition-colors"
+                        required>
+                </div>
+            </div>
+
+            <!-- Email & Phone Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </div>
+                        <input type="email" id="email" name="to_email"
+                            class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-xl focus:ring-indigo-500 focus:border-indigo-500 transition-colors"
+                            placeholder="john@example.com" required>
+                    </div>
+                </div>
+                <div>
+                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                        </div>
+                        <input type="tel" id="phone"
+                            class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-xl focus:ring-indigo-500 focus:border-indigo-500 transition-colors"
+                            placeholder="(555) 123-4567" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Password -->
+            <div>
+                <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                        <i data-lucide="lock" class="w-5 h-5"></i>
+                    </div>
+                    <input type="password" id="password"
+                        class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-xl focus:ring-indigo-500 focus:border-indigo-500 transition-colors"
+                        placeholder="••••••••" required>
+                </div>
+                <p class="text-xs text-gray-500 mt-1">Must be at least 8 characters</p>
+            </div>
+
+            <button type="submit" id="submit-btn"
+                class="w-full flex justify-center py-4 px-4 border border-transparent rounded-xl shadow-sm text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-all transform hover:-translate-y-0.5">
+                Create Account
+            </button>
+        </form>
+
+        <!-- Footer -->
+        <div class="mt-6 text-center">
+            <p class="text-sm text-gray-500">
+                Already have an account? <a href="login.html"
+                    class="font-medium text-indigo-600 hover:text-indigo-500">Sign in</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        function handleRegister(e) {
+            e.preventDefault();
+            const btn = document.getElementById('submit-btn');
+            const originalText = btn.innerText;
+
+            // 1. Get User Input
+            const email = document.getElementById('email').value;
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const dob = document.getElementById('dob').value;
+
+            // 2. Generate Random 4-digit OTP
+            const otpCode = Math.floor(1000 + Math.random() * 9000).toString();
+            console.log("Generated OTP:", otpCode); // For debugging
+
+            // 3. Store TEMP data to check/commit on next page
+            localStorage.setItem('verification_otp', otpCode);
+            // Save full user bundle to temp storage
+            const tempUserData = {
+                name: name,
+                email: email,
+                phone: phone,
+                dob: dob,
+                timestamp: new Date().toISOString()
+            };
+            localStorage.setItem('temp_registration_data', JSON.stringify(tempUserData));
+
+            // Change button to loading state
+            btn.innerText = "Sending OTP...";
+            btn.disabled = true;
+            btn.classList.add('opacity-75', 'cursor-not-allowed');
+
+            // 4. Send Email via EmailJS
+            // PARAMETERS: service_id, template_id, template_params, public_key
+            emailjs.send("service_k9h2tem", "template_q9d8uwk", {
+                to_name: name,
+                otp: otpCode,
+                email: email,
+            }, "8WbwBc6VSCvmaOS-l")
+                .then(function (response) {
+                    console.log('SUCCESS!', response.status, response.text);
+                    alert('OTP sent successfully to ' + email);
+                    window.location.href = `otp.html?email=${encodeURIComponent(email)}`;
+                }, function (error) {
+                    console.log('FAILED...', error);
+                    alert('Failed to send email.\n\nError Details:\n' + JSON.stringify(error) + '\n\nPlease screenshot this and send it to me.');
+
+                    // Reset button
+                    btn.innerText = originalText;
+                    btn.disabled = false;
+                    btn.classList.remove('opacity-75', 'cursor-not-allowed');
+                });
+        }
+    </script>
+</body>
+
+</html>

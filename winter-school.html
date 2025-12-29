@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winter School in Paris | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                        paris: '#1a4c7e', // Classic French Blue
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-gradient-to-tr from-primary to-secondary p-2 rounded-lg">
+                        <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600">Sunil
+                        University</span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="global-network.html" class="text-primary font-medium transition-colors">Global Network</a>
+                    <a href="login.html"
+                        class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-full font-medium shadow-lg hover:shadow-indigo-500/30 transition-all">Portal
+                        Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-32 overflow-hidden h-screen flex items-center">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                alt="Paris Eiffel Tower" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-white text-center">
+            <div class="max-w-4xl mx-auto animate-slide-up">
+                <p class="text-lg md:text-xl font-light tracking-[0.2em] mb-4 uppercase">International Immersion 2026
+                </p>
+                <h1 class="text-6xl md:text-8xl font-serif font-bold mb-6 drop-shadow-lg">Winter School<br><span
+                        class="italic text-paris-300">in Paris</span></h1>
+                <p class="text-xl md:text-2xl text-gray-100 leading-relaxed mb-10 font-light">
+                    Experience art, culture, and innovation in the heart of France.
+                </p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <a href="#apply"
+                        class="bg-white text-gray-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-xl hover:scale-105">
+                        Apply Now for 2026
+                    </a>
+                    <a href="#details"
+                        class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all">
+                        View Itinerary
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Program Details -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center mb-20" id="details">
+            <div>
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-6">A Transformative Experience</h2>
+                <p class="text-lg text-gray-600 leading-relaxed mb-6">
+                    Our Winter School program offers a unique blend of academic learning and cultural immersion. Hosted
+                    at our partner institution via Sorbonne University, students will engage in workshops focused on
+                    **European Business Strategies** and **Luxury Brand Management**, while exploring the historic
+                    streets of Paris.
+                </p>
+
+                <div class="space-y-4">
+                    <div class="flex items-center p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                        <div
+                            class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center mr-4 text-blue-600">
+                            <i data-lucide="calendar" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">Dates</p>
+                            <p class="font-bold text-gray-900">January 5th - January 25th, 2026</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                        <div
+                            class="w-12 h-12 bg-purple-50 rounded-full flex items-center justify-center mr-4 text-purple-600">
+                            <i data-lucide="map-pin" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">Location</p>
+                            <p class="font-bold text-gray-900">Latin Quarter, Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                        <div
+                            class="w-12 h-12 bg-green-50 rounded-full flex items-center justify-center mr-4 text-green-600">
+                            <i data-lucide="credit-card" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">Scholarships</p>
+                            <p class="font-bold text-gray-900">Full funding available for top 5 applicants</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="absolute -top-4 -left-4 w-24 h-24 bg-paris/10 rounded-full z-0"></div>
+                <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-secondary/10 rounded-full z-0"></div>
+                <img src="https://images.unsplash.com/photo-1543349689-9a4d426bee8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    class="rounded-2xl shadow-2xl relative z-10 w-full transform -rotate-2 hover:rotate-0 transition-transform duration-500">
+            </div>
+        </div>
+
+        <!-- Banner -->
+        <div class="bg-gray-900 rounded-3xl p-12 text-center text-white relative overflow-hidden mb-20" id="apply">
+            <div
+                class="absolute top-0 left-0 w-full h-full opacity-20 bg-[url('https://www.transparenttextures.com/patterns/diagmonds-light.png')]">
+            </div>
+            <div class="relative z-10">
+                <h2 class="text-3xl md:text-5xl font-serif font-bold mb-6">Applications Open for 2026</h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8">
+                    Limited seats available. Don't miss this opportunity to expand your global network and gain
+                    international exposure.
+                </p>
+                <form class="max-w-md mx-auto space-y-4 bg-white/10 p-6 rounded-2xl backdrop-blur-sm">
+                    <input type="email" placeholder="Enter your student email"
+                        class="w-full px-4 py-3 rounded-lg bg-white/90 border-0 text-gray-900 placeholder-gray-500 focus:ring-2 focus:ring-secondary outline-none">
+                    <button type="button"
+                        onclick="alert('Thank you! Initial registration recorded. We will contact you shortly.')"
+                        class="w-full bg-secondary hover:bg-pink-600 text-white font-bold py-3 rounded-lg transition-colors shadow-lg">
+                        Start Application
+                    </button>
+                    <p class="text-xs text-gray-400 mt-2">Early bird deadline: October 30, 2025</p>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Sunil University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

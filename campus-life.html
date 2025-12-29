@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Life | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-gradient-to-tr from-primary to-secondary p-2 rounded-lg">
+                        <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600">Sunil
+                        University</span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="admissions.html"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">Admissions</a>
+                    <a href="campus-life.html" class="text-primary font-medium transition-colors">Campus Life</a>
+                    <a href="login.html"
+                        class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-full font-medium shadow-lg hover:shadow-indigo-500/30 transition-all">Portal
+                        Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 bg-green-900 overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                alt="Campus Life" class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-br from-green-900/90 to-blue-900/80"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-white text-center">
+            <div class="max-w-3xl mx-auto animate-slide-up">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">More Than Just Classes</h1>
+                <p class="text-xl text-green-100 leading-relaxed mb-10">
+                    Discover a vibrant community where you can pursue your passions, make lifelong friends, and create
+                    unforgettable memories.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-24">
+
+        <!-- Sections Grid -->
+        <section class="grid md:grid-cols-2 gap-12">
+
+            <!-- Housing -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100 group">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center mb-4">
+                        <span class="bg-indigo-100 p-2 rounded-lg text-indigo-600 mr-3"><i data-lucide="home"
+                                class="w-6 h-6"></i></span>
+                        <h3 class="text-2xl font-bold text-gray-900">Student Housing</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Modern, comfortable dormitories and apartments designed to feel like
+                        home. Options available for single or shared occupancy with high-speed internet and recreation
+                        lounges.</p>
+                    <a href="#" class="text-indigo-600 font-bold hover:underline">Explore Housing Options &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Clubs -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100 group">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center mb-4">
+                        <span class="bg-pink-100 p-2 rounded-lg text-pink-600 mr-3"><i data-lucide="music"
+                                class="w-6 h-6"></i></span>
+                        <h3 class="text-2xl font-bold text-gray-900">Clubs & Societies</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Over 50 student-led organizations including Music, Drama, Robotics,
+                        Debate, and Eco-Club. There's something for everyone to get involved in.</p>
+                    <a href="#" class="text-pink-600 font-bold hover:underline">View All Clubs &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Sports -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100 group">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1587280501635-68a6e82cd5ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center mb-4">
+                        <span class="bg-orange-100 p-2 rounded-lg text-orange-600 mr-3"><i data-lucide="activity"
+                                class="w-6 h-6"></i></span>
+                        <h3 class="text-2xl font-bold text-gray-900">Sports & Fitness</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">World-class athletic facilities featuring an Olympic-sized pool,
+                        football stadium, tennis courts, and a state-of-the-art gym.</p>
+                    <a href="#" class="text-orange-600 font-bold hover:underline">See Facilities &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Dining -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100 group">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center mb-4">
+                        <span class="bg-teal-100 p-2 rounded-lg text-teal-600 mr-3"><i data-lucide="coffee"
+                                class="w-6 h-6"></i></span>
+                        <h3 class="text-2xl font-bold text-gray-900">Dining Services</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Nutritious and delicious meal plans catering to all dietary needs.
+                        From cafeterias to coffee shops, fuel your studies with great food.</p>
+                    <a href="#" class="text-teal-600 font-bold hover:underline">Check Menus &rarr;</a>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Events Calendar Placeholder -->
+        <section class="bg-gray-900 text-white rounded-3xl p-12 text-center">
+            <h2 class="text-3xl font-bold mb-4">Upcoming Events</h2>
+            <p class="text-gray-400 mb-8 max-w-2xl mx-auto">Don't miss out on campus festivals, guest lectures, and
+                workshops happening this month.</p>
+            <div class="grid md:grid-cols-3 gap-6 text-left">
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700">
+                    <p class="text-secondary font-bold text-sm mb-2">OCT 15</p>
+                    <h4 class="font-bold text-lg mb-2">Tech Innovation Summit</h4>
+                    <p class="text-gray-400 text-sm">Main Auditorium, 10:00 AM</p>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700">
+                    <p class="text-secondary font-bold text-sm mb-2">OCT 20</p>
+                    <h4 class="font-bold text-lg mb-2">Cultural Fest: "Utsav"</h4>
+                    <p class="text-gray-400 text-sm">Campus Grounds, 5:00 PM</p>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700">
+                    <p class="text-secondary font-bold text-sm mb-2">NOV 05</p>
+                    <h4 class="font-bold text-lg mb-2">Alumni Meet 2024</h4>
+                    <p class="text-gray-400 text-sm">Conference Hall, 11:00 AM</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Sunil University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

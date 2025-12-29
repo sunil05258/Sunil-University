@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert Faculty | Sunil University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-gradient-to-tr from-primary to-secondary p-2 rounded-lg">
+                        <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600">Sunil
+                        University</span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="departments.html"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">Departments</a>
+                    <a href="programs.html"
+                        class="text-gray-600 hover:text-primary font-medium transition-colors">Programs</a>
+                    <a href="login.html"
+                        class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-full font-medium shadow-lg hover:shadow-indigo-500/30 transition-all">Portal
+                        Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 bg-pink-900 overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                alt="Lecture Hall" class="w-full h-full object-cover grayscale opacity-50 mix-blend-multiply">
+            <div class="absolute inset-0 bg-gradient-to-r from-pink-900 via-pink-900/90 to-pink-900/60"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-white text-center">
+            <div class="max-w-3xl mx-auto animate-slide-up">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">Meet Our <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-pink-300 to-indigo-300">Expert
+                        Faculty</span></h1>
+                <p class="text-xl text-pink-100 leading-relaxed">
+                    Mentors, researchers, and industry pioneers dedicated to shaping the next generation of leaders.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+        <!-- Dean's Message -->
+        <section
+            class="bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-gray-100 flex flex-col md:flex-row gap-8 md:gap-16 items-center">
+            <div class="w-48 h-48 md:w-64 md:h-64 shrink-0 relative">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Dean" class="w-full h-full object-cover rounded-full border-4 border-indigo-50 shadow-lg">
+                <div class="absolute bottom-4 right-4 bg-indigo-600 text-white p-2 rounded-full shadow-lg">
+                    <i data-lucide="quote" class="w-5 h-5"></i>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Message from the Dean</h2>
+                <p class="text-gray-600 italic text-lg leading-relaxed mb-6">
+                    "At Sunil University, we believe that great education starts with great teachers. Our faculty
+                    members are not just academicians; they are active researchers and consultants who bring real-world
+                    challenges into the classroom. We are committed to fostering an environment of intellectual
+                    curiosity and rigorous inquiry."
+                </p>
+                <div>
+                    <p class="font-bold text-gray-900 text-lg">Dr. Richard Sterling</p>
+                    <p class="text-indigo-600">Dean of Academic Affairs, PhD Harvard</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Faculty Grid -->
+        <section>
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Distinguished Professors</h2>
+
+                <div class="mt-4 md:mt-0 relative">
+                    <i data-lucide="filter" class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5"></i>
+                    <select id="dept-filter"
+                        class="pl-10 pr-8 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white shadow-sm appearance-none cursor-pointer">
+                        <option value="All">All Departments</option>
+                        <!-- Options populated by JS -->
+                    </select>
+                    <i data-lucide="chevron-down"
+                        class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 w-4 h-4 pointer-events-none"></i>
+                </div>
+            </div>
+
+            <div id="faculty-grid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Faculty cards will be inserted here by JavaScript -->
+                <div class="col-span-full text-center py-20 text-gray-500">
+                    <div
+                        class="inline-block animate-spin rounded-full h-8 w-8 border-4 border-indigo-500 border-t-transparent">
+                    </div>
+                    <p class="mt-2">Loading faculty profiles...</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#"
+                    class="inline-flex items-center text-indigo-600 font-bold hover:text-indigo-800 transition-colors">
+                    View Full Directory <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Sunil University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Global variables
+        let allFacultyData = [];
+        const container = document.getElementById('faculty-grid');
+        const filterSelect = document.getElementById('dept-filter');
+
+        const departments = [
+            "Computer Science", "Artificial Intelligence", "Information Technology",
+            "Mechanical Eng.", "Civil Engineering", "Electrical Eng.",
+            "Business Administration", "Economics", "Marketing", "Finance",
+            "Physics", "Chemistry", "Mathematics", "Biotechnology",
+            "English Literature", "Psychology", "Law", "Architecture"
+        ];
+
+        // Populate Filter
+        departments.sort().forEach(dept => {
+            const option = document.createElement('option');
+            option.value = dept;
+            option.textContent = dept;
+            filterSelect.appendChild(option);
+        });
+
+        // Filter Event Listener
+        filterSelect.addEventListener('change', (e) => {
+            const selected = e.target.value;
+            if (selected === 'All') {
+                renderFaculty(allFacultyData);
+            } else {
+                const filtered = allFacultyData.filter(f => f.department === selected);
+                renderFaculty(filtered);
+            }
+        });
+
+        // Dynamic Faculty Loader
+        async function loadFaculty() {
+            const positions = ["Professor", "Associate Professor", "Assistant Professor", "Senior Lecturer", "Head of Dept."];
+
+            try {
+                // Fetch 70 Indian profiles and 30 Foreign profiles (US, UK, AU, CA)
+                const [resIn, resForeign] = await Promise.all([
+                    fetch('https://randomuser.me/api/?results=70&nat=in'),
+                    fetch('https://randomuser.me/api/?results=30&nat=us,gb,au,ca')
+                ]);
+
+                const dataIn = await resIn.json();
+                const dataForeign = await resForeign.json();
+
+                // Combine and shuffle raw data
+                let rawFaculty = [...dataIn.results, ...dataForeign.results];
+                rawFaculty.sort(() => Math.random() - 0.5);
+
+                // Process data to assign stable departments
+                allFacultyData = rawFaculty.map(user => {
+                    const dept = departments[Math.floor(Math.random() * departments.length)];
+                    const pos = positions[Math.floor(Math.random() * positions.length)];
+                    const isDr = Math.random() > 0.3; // 70% chance of being Dr.
+                    const name = `${isDr ? 'Dr.' : 'Prof.'} ${user.name.first} ${user.name.last}`;
+
+                    return {
+                        name: name,
+                        position: pos,
+                        department: dept,
+                        image: user.picture.large
+                    };
+                });
+
+                // Initial Render
+                renderFaculty(allFacultyData);
+
+            } catch (error) {
+                console.error("Failed to load faculty", error);
+                container.innerHTML = '<p class="text-center text-red-500 col-span-full">Failed to load faculty profiles. Please check your internet connection.</p>';
+            }
+        }
+
+        function renderFaculty(facultyList) {
+            if (facultyList.length === 0) {
+                container.innerHTML = '<p class="text-center text-gray-500 col-span-full py-12">No faculty members found in this department.</p>';
+                return;
+            }
+
+            container.innerHTML = facultyList.map(user => {
+                // Encode params for URL
+                const params = new URLSearchParams({
+                    name: user.name,
+                    pos: user.position,
+                    dept: user.department,
+                    img: user.image
+                }).toString();
+                const profileUrl = `faculty-profile.html?${params}`;
+
+                return `
+                <a href="${profileUrl}" class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 animate-fade-in block">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="${user.image}" alt="${user.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+                            <span class="text-white font-medium text-sm">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">${user.name}</h3>
+                        <p class="text-indigo-600 text-sm font-medium mb-1">${user.position}</p>
+                        <p class="text-gray-400 text-xs mb-4 uppercase tracking-wide">${user.department}</p>
+                        <div class="flex justify-center space-x-3 pt-4 border-t border-gray-50">
+                            <div class="text-gray-400 group-hover:text-indigo-600 transition-colors"><i data-lucide="linkedin" class="w-4 h-4"></i></div>
+                            <div class="text-gray-400 group-hover:text-indigo-600 transition-colors"><i data-lucide="mail" class="w-4 h-4"></i></div>
+                            <div class="text-gray-400 group-hover:text-indigo-600 transition-colors"><i data-lucide="book-open" class="w-4 h-4"></i></div>
+                        </div>
+                    </div>
+                </a>
+            `}).join('');
+
+            lucide.createIcons();
+        }
+
+        // Run on load
+        loadFaculty();
+    </script>
+</body>
+
+</html>
